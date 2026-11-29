@@ -1,10 +1,10 @@
 {
-  "lastAttemptAt": "2026-11-29T11:00:11.127Z",
-  "lastSuccessAt": "2026-11-29T11:00:11.127Z",
+  "lastAttemptAt": "2026-11-29T11:58:03.696Z",
+  "lastSuccessAt": "2026-11-29T11:58:03.696Z",
   "ok": true,
   "message": "146 characters: 0 refreshed, 144 unchanged, 2 private or inactive, 0 failed. 153 API requests. Roster unchanged.",
   "mode": "scheduled",
-  "durationMs": 8741,
+  "durationMs": 7867,
   "members": 146,
   "fetched": 0,
   "unchanged": 144,
