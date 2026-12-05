@@ -1,15 +1,15 @@
 {
-  "lastAttemptAt": "2026-12-05T01:47:57.787Z",
-  "lastSuccessAt": "2026-12-05T01:47:57.787Z",
+  "lastAttemptAt": "2026-12-05T10:42:37.526Z",
+  "lastSuccessAt": "2026-12-05T10:42:37.526Z",
   "ok": true,
-  "message": "145 characters: 142 refreshed, 1 unchanged, 2 private or inactive, 0 failed. 1286 API requests. Roster updated.",
+  "message": "145 characters: 2 refreshed, 141 unchanged, 2 private or inactive, 0 failed. 167 API requests. Roster updated.",
   "mode": "scheduled",
-  "durationMs": 65047,
+  "durationMs": 8512,
   "members": 145,
-  "fetched": 142,
-  "unchanged": 1,
+  "fetched": 2,
+  "unchanged": 141,
   "unavailable": 2,
   "failed": 0,
-  "requests": 1286,
+  "requests": 167,
   "rosterChanged": true
 }
