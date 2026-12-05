@@ -45,6 +45,9 @@ def shell(title, desc, url_name, main_html):
 def rebuild_sitemap():
     """Regenerate sitemap.xml from every page (see tools/build_sitemap.py)."""
     import importlib.util
+    # structured data for the new post and the rebuilt archive (tools/build_seo.py)
+    spec = importlib.util.spec_from_file_location("build_seo", os.path.join(ROOT, "tools", "build_seo.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod); mod.main()
     spec = importlib.util.spec_from_file_location("build_sitemap", os.path.join(ROOT, "tools", "build_sitemap.py"))
     mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod); mod.main()
     # and the site-wide search index, so the new post is searchable at once
