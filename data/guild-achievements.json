@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T04:15:55.614Z",
+  "updatedAt": "2026-12-07T08:19:59.977Z",
   "totalPoints": 70,
   "totalQuantity": 7,
   "completed": 7,
@@ -91,7 +91,7 @@
       "reward": "Reward: Shroud of Cooperation",
       "completedAt": null,
       "progress": {
-        "done": 9,
+        "done": 10,
         "of": 13,
         "amount": null
       }
@@ -466,7 +466,7 @@
       "reward": null,
       "completedAt": null,
       "progress": {
-        "done": 3,
+        "done": 4,
         "of": 13,
         "amount": null
       }
