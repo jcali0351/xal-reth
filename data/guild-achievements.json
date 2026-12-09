@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:19:59.977Z",
+  "updatedAt": "2026-12-09T05:47:31.835Z",
   "totalPoints": 70,
   "totalQuantity": 7,
   "completed": 7,
@@ -318,7 +318,7 @@
       "progress": {
         "done": 0,
         "of": null,
-        "amount": 34
+        "amount": 36
       }
     },
     {
@@ -931,7 +931,7 @@
       "reward": null,
       "completedAt": null,
       "progress": {
-        "done": 7,
+        "done": 8,
         "of": 10,
         "amount": null
       }
