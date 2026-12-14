@@ -509,7 +509,7 @@
   </url>
   <url>
     <loc>https://jcali0351.github.io/xal-reth/news.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://jcali0351.github.io/xal-reth/img/xalreth-card.jpg</image:loc></image:image>
@@ -518,11 +518,19 @@
   </url>
   <url>
     <loc>https://jcali0351.github.io/xal-reth/herald.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://jcali0351.github.io/xal-reth/img/xalreth-card.jpg</image:loc></image:image>
     <xhtml:a href="https://jcali0351.github.io/xal-reth/herald.html"><xr:title>The Herald Archive</xr:title><xr:desc>Every official post of the Coil Herald, the news page of the Cult of Xal'Reth, a World of Warcraft roleplay guild.</xr:desc></xhtml:a>
+  </url>
+  <url>
+    <loc>https://jcali0351.github.io/xal-reth/herald-20261214-0749-the-hymn-of-the-loading-bar-a-morning-song-for-t.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+    <image:image><image:loc>https://jcali0351.github.io/xal-reth/img/xalreth-card.jpg</image:loc></image:image>
+    <xhtml:a href="https://jcali0351.github.io/xal-reth/herald-20261214-0749-the-hymn-of-the-loading-bar-a-morning-song-for-t.html"><xr:title>The Hymn of the Loading Bar: A Morning Song for the Moment Between Zones</xr:title><xr:desc>A short new hymn of the Low Choir, sung under the breath while the bar fills on its own and nobody can hurry it. Four stanzas, one refrain, and notes on when the faithful may stop singing.</xr:desc></xhtml:a>
   </url>
   <url>
     <loc>https://jcali0351.github.io/xal-reth/herald-20261213-1949-questions-to-the-inner-scale-forty-alts-the-need.html</loc>
