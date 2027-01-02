@@ -1,0 +1,11 @@
+{
+  "updatedAt": "2027-01-02T08:31:19.412Z",
+  "ok": true,
+  "message": "26116 items (75273 realm auctions, 193787 commodity listings); looked up 7 new names.",
+  "counts": {
+    "realmAuctions": 75273,
+    "commodityListings": 193787,
+    "items": 26116,
+    "named": 26116
+  }
+}
